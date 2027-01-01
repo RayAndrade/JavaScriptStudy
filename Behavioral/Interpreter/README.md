@@ -1,7 +1,7 @@
 
 ## 🗣️ What Is the Interpreter Design Pattern?
 
-The **Interpreter** pattern is a behavioral pattern that defines a **grammar** for a language and uses an interpreter to process and evaluate statements in that language.
+The **Interpreter** pattern is a Interpreter pattern that defines a **grammar** for a language and uses an interpreter to process and evaluate statements in that language.
 
 Think of it like a **calculator** that understands math expressions — you feed it `"2 + 2"` and it knows how to interpret and solve it.
 

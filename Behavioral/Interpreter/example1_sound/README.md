@@ -1,5 +1,3 @@
-Perfect 👍 Thanks for confirming. I’ll prepare a **math expression interpreter** (addition and subtraction only) since it is the most concrete and easy for college students to follow. We’ll follow the GoF class names and UML structure.
-
 Your folder will look like this:
 
 ```
